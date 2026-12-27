@@ -1,2 +1,2 @@
 # esp32-cat-lamp
-A mood changing jar - In Working Progress
+A temp changing jar - In Working Progress
